@@ -8,7 +8,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
     "lint": "eslint .",
     "test": "node --experimental-test-module-mocks --test tests/*.test.mjs"
   },
@@ -34,6 +35,7 @@
     "eslint-config-next": "16.4.3",
     "tailwindcss": "^4",
     "tw-animate-css": "^1.3.6",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.177.0"
   }
 }
