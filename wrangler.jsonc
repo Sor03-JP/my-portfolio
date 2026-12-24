@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "my-portfolio",
+  "compatibility_date": "2026-12-24",
+  "main": "worker.mjs",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/Portfolio-motion.mp4", "/Portfolio-responsive.mp4"]
+  },
+  "routes": [{ "pattern": "sora-bebe.com", "custom_domain": true }]
+}
