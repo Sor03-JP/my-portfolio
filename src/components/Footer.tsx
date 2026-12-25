@@ -63,7 +63,7 @@ const Footer = () => {
         {/* social links */}
         <div className="flex items-center gap-x-6">
           <a
-            href="https://x.com/Sora27_eng"
+            href="https://x.com/sorabebe_"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-x-1 text-sm text-primary transition-colors hover:text-primary/80"

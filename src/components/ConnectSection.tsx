@@ -109,8 +109,8 @@ const ConnectSection = () => {
           <ConnectLink
             icon={<Twitter className="h-5 w-5 text-gray-400"/>}
             serviceName="X (Twitter)"
-            accountName="@Sora27_eng"
-            href="https://x.com/Sora27_eng"
+            accountName="@sorabebe_"
+            href="https://x.com/sorabebe_"
           />
           <ConnectLink
             icon={<Github className="h-5 w-5 text-gray-400"/>}
